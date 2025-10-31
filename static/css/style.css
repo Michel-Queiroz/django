@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+h1{
+    display: flex;
+    align-items: center;
+    font-family:serif;
+    font-style: italic;
+    margin-left: 250px;
+}
+.header{
+    color: rgb(217, 162, 24);
+    background-color: rgb(11, 12, 12);
+    font-size: medium;
+    
+}
+nav{
+    align-items: center;
+    text-decoration: none;
+    
+
+}
+nav a{
+    color: rgb(217, 162, 24);
+    margin-left: 150px;
+    font-family:sans-serif;
+    font-style: italic;
+    text-decoration: none;
+    
+}
+nav a:hover{
+    color: rgb(246, 113, 4);
+}
